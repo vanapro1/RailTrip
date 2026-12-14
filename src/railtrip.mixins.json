@@ -1,0 +1,2 @@
+{"required":true,"package":"railtrip.mixin","compatibilityLevel":"JAVA_25","client":["Keys","PauseMenu"],"mixins":["CartMixin"],"injectors":{"defaultRequire":1}}
+
