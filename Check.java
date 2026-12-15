@@ -72,6 +72,3 @@ class Check {
   System.out.println(count+" checks OK");
  }
 }
-
-
-

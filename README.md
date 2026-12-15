@@ -1,6 +1,6 @@
 # RailTrip
 
-**Minecraft Java 26.3 · Fabric · Java 25 · 1.6.1**
+**Minecraft Java 1.14–26.4 · Fabric · 1.7.0**
 
 [Русское руководство](README.ru.md) · [Release notes](CHANGELOG.md) · [Build instructions](BUILD.md)
 
@@ -10,14 +10,14 @@ Start a cross-country railway with a single rail. RailTrip builds ahead of your 
 
 ### First ride
 
-1. Install the mod in the mods folder of a Minecraft Java 26.3 Fabric instance. Start a singleplayer world where you can build.
+1. [Download the universal JAR](https://github.com/vanapro1/RailTrip/releases/download/v1.7.0/RailTrip-1.7.0-Universal-Fabric.jar). Remove any previous RailTrip JAR and place the new file in the mods folder of a supported Minecraft Java Fabric instance. Start a singleplayer world where you can build.
 2. Place an ordinary rail and a rideable minecart. Get in and face your intended direction while stationary.
 3. Hold a compass in either hand. A moving cart follows its current direction. Put the compass away to stop construction. The cart can keep rolling.
 4. Press Esc and choose RailTrip, or press R in the world. The settings screen is in Russian.
 
 Choose terrain following or a level route. Adjust speed, construction distance, lighting, fence style and sparks. Toggle bridges, tunnels, whole-tree cutting and moving mobs out of the way. Changes apply to new construction and are saved in config/railtrip.properties.
 
-Tested in singleplayer with Java 25 and Fabric Loader 0.20.1. Fabric API is not required. Installing only on your client does not enable construction on remote servers.
+Experimental support for 49 releases. In-game tests covered 1.20.1 and 26.3. [Java requirements and test coverage](CHANGELOG.md). Fabric API is not required. Installing only on your client does not enable construction on remote servers.
 
 ## Development
 

@@ -8,3 +8,8 @@ logs/
 config/
 saves/
 *.log
+multi/cp.txt
+multi/shared/
+multi/1.*/
+multi/26.*/
+__pycache__/

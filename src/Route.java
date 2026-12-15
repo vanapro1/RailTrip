@@ -29,6 +29,3 @@ public final class Route {
  }
  public static boolean bridge(Cell floor){return floor!=Cell.SOLID;}
 }
-
-
-

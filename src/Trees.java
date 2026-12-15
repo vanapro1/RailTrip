@@ -67,4 +67,3 @@ final class Trees {
   for(var p:logs)w.setBlock(p,Blocks.AIR.defaultBlockState(),3);
  }
 }
-

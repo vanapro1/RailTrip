@@ -229,8 +229,3 @@ public final class Driver {
   c.setDeltaMovement(dir.getStepX()*speed,0,dir.getStepZ()*speed);
  }
 }
-
-
-
-
-

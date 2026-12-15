@@ -31,4 +31,3 @@ public final class Panel extends Screen {
   g.centeredText(font,"Компас в руке включает автопрокладку",width/2,height/2-72,0xffeeeeee);
  }
 }
-
